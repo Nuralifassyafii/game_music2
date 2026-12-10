@@ -42,7 +42,6 @@ public class MusicBoxScripts : MonoBehaviour
     [ContextMenu("Test Play")]
     public void Playing()
     {
-        Debug.Log("Test music");
         music.PlayOneShot(musicClip, 1f);
         
     }
