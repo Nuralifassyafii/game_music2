@@ -32,9 +32,9 @@ public class MovementPlayer : MonoBehaviour
 
     public void OnInteract(InputAction.CallbackContext context)
     {
-        if(context.started && isHitMusicBox)
+        if(context.started && isHitMusicBox && interactMusicBox != null)
         {
-            GameContext.SceneEvents.Publish<StructMusic>(new StructMusic(interactMusicBox.GetMusicSource(), interactMusicBox.GetMusicClip()));
+            interactMusicBox.Playing();
         }
     }
 

@@ -9,14 +9,13 @@ public class MusicBoxScripts : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        music.Play();
         material = GetComponent<Renderer>().material;
-        //GameContext.SceneEvents.Subscribe<StructMusic>(PlayMusic);
+        GameContext.SceneEvents.Subscribe<StructMusic>(PlayMusic);
     }
 
     private void OnDisable()
     {
-        //GameContext.SceneEvents?.Unsubscribe<StructMusic>(PlayMusic);
+        GameContext.SceneEvents?.Unsubscribe<StructMusic>(PlayMusic);
     }
 
     // Update is called once per frame
@@ -44,7 +43,7 @@ public class MusicBoxScripts : MonoBehaviour
     public void Playing()
     {
         Debug.Log("Test music");
-        music.spatialBlend = 0f;
+        music.PlayOneShot(musicClip, 1f);
         
     }
 
