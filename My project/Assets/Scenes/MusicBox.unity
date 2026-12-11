@@ -1117,6 +1117,15 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MusicBoxScripts
   music: {fileID: 323260209}
   musicClip: {fileID: 8300000, guid: 3ace059bbc1680145adbfc563c03c5f3, type: 3}
+  choices:
+  - ChoicesName: Cinta n rahasia
+    isTrue: 0
+  - ChoicesName: Cinta Dan Rahasia
+    isTrue: 1
+  - ChoicesName: Cinta Dawn Rahasia
+    isTrue: 0
+  - ChoicesName: Cin tadan Rahasia
+    isTrue: 0
 --- !u!23 &939465648
 MeshRenderer:
   m_ObjectHideFlags: 0

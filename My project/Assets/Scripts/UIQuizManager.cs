@@ -1,4 +1,5 @@
 using System.Collections;
+using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -7,6 +8,7 @@ public class UIQuizManager : MonoBehaviour
     [SerializeField] private GameObject canvas;
     [SerializeField] private Image fillImage;
     [SerializeField] private Slider slider;
+    [SerializeField] private List<GameObject>
     private float countDownTime = 10f;
     
     public void ActivateCanvas()
@@ -18,6 +20,8 @@ public class UIQuizManager : MonoBehaviour
     {
         canvas.SetActive(false);
     }
+
+    public void Change
 
     public void ChangeFillImageColor(float currentPercentage)
     {
