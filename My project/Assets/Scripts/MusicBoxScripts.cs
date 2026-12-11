@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using Unity.VisualScripting;
 using UnityEngine;
 
@@ -5,12 +6,20 @@ public class MusicBoxScripts : MonoBehaviour
 {
     [SerializeField] private AudioSource music;
     [SerializeField] private AudioClip musicClip;
+    [SerializeField] private List<ClassMusicChoices> choices;
+    private UIQuizManager canvas;
     private Material material;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
         material = GetComponent<Renderer>().material;
         GameContext.SceneEvents.Subscribe<StructMusic>(PlayMusic);
+    }
+
+    private void Awake()
+    {
+        canvas = FindFirstObjectByType<UIQuizManager>();
+        canvas.DeactivateCanvas();
     }
 
     private void OnDisable()
@@ -22,6 +31,14 @@ public class MusicBoxScripts : MonoBehaviour
     void Update()
     {
         
+    }
+
+    public void ShowCanvasQuiz()
+    {
+        if(canvas != null)
+        {
+            canvas.ActivateCanvas();
+        }
     }
 
     public AudioClip GetMusicClip()
@@ -42,6 +59,7 @@ public class MusicBoxScripts : MonoBehaviour
     [ContextMenu("Test Play")]
     public void Playing()
     {
+        ShowCanvasQuiz();
         music.PlayOneShot(musicClip, 1f);
         
     }

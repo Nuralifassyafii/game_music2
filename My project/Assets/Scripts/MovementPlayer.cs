@@ -10,9 +10,11 @@ public class MovementPlayer : MonoBehaviour
     private Vector2 rotation;
     private Boolean isHitMusicBox = false;
     private MusicBoxScripts interactMusicBox = null;
+    private StateManager stateManager;
 
     void Start()
     {
+        stateManager = FindFirstObjectByType<StateManager>();
         rb = this.GetComponent<Rigidbody>();
     }
 
@@ -58,14 +60,25 @@ public class MovementPlayer : MonoBehaviour
         }
     }
 
-    public void GetMusicSource(AudioSource musicSource, AudioClip musicClip)
+    public void ChangeState()
     {
-        
+        if(stateManager.GetCurrentState() == EnumState.moving)
+        {
+            stateManager.SetState(EnumState.ui);
+        }
+        else
+        {
+            stateManager.SetState(EnumState.moving);
+        }
     }
 
     // Update is called once per frame
     void Update()
     {
         MovementPlayerInput(1);
+        if(stateManager!=null && stateManager.GetCurrentState() == EnumState.moving)
+        {
+            Debug.Log("Player is moving");
+        }
     }
 }
