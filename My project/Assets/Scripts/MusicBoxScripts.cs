@@ -1,67 +1,78 @@
+using System;
+using System.Collections;
 using System.Collections.Generic;
+using TMPro;
+using Unity.Multiplayer.Center.Common;
 using Unity.VisualScripting;
 using UnityEngine;
 
 public class MusicBoxScripts : MonoBehaviour
 {
-    [SerializeField] private AudioSource music;
     [SerializeField] private AudioClip musicClip;
-    [SerializeField] private List<ClassMusicChoices> choices;
-    private UIQuizManager canvas;
+    [SerializeField] private List<String> choices;
+    [SerializeField] private int correctAnswer; // 1-4
+
+    private Boolean isCooldown = false;
+    private UIQuizManager uiQuizManager;
     private Material material;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
+        Cursor.visible = false;
         material = GetComponent<Renderer>().material;
-        GameContext.SceneEvents.Subscribe<StructMusic>(PlayMusic);
     }
 
     private void Awake()
     {
-        canvas = FindFirstObjectByType<UIQuizManager>();
-        canvas.DeactivateCanvas();
+        uiQuizManager = FindFirstObjectByType<UIQuizManager>();
+        uiQuizManager.DeactivateCanvas();
     }
 
-    private void OnDisable()
-    {
-        GameContext.SceneEvents?.Unsubscribe<StructMusic>(PlayMusic);
-    }
 
     // Update is called once per frame
     void Update()
     {
-        
+
+    }
+
+    public void SetIsCooldown(Boolean Cooldown)
+    {
+        isCooldown = Cooldown;
     }
 
     public void ShowCanvasQuiz()
     {
-        if(canvas != null)
+        if (uiQuizManager != null)
         {
-            canvas.ActivateCanvas();
+            uiQuizManager.ActivateCanvas();
+        }
+        uiQuizManager.ChangeChoices(choices);
+        uiQuizManager.FilledCorrectAnswer(correctAnswer);
+    }
+
+    public void Playing()
+    {
+        if (!isCooldown && !uiQuizManager.GetIsLocked())
+        {
+            uiQuizManager.SetIsLocked(true);
+            Cursor.visible = true;
+            ShowCanvasQuiz();
+            uiQuizManager.SetPickedMusic(musicClip);
+            uiQuizManager.SetMusicBoxObject(this.gameObject);
+            uiQuizManager.PlayMusic();
+            uiQuizManager.StartCountdown();
+        }
+        else
+        {
+            //set alert here
+            Debug.Log("Still Cooldown");
         }
     }
 
-    public AudioClip GetMusicClip()
+    public IEnumerator Cooldown()
     {
-        return musicClip;
-    }
-
-    public AudioSource GetMusicSource()
-    {
-        return music;
-    }
-
-    public void PlayMusic(StructMusic evt)
-    {
-        evt.audioSource.PlayOneShot(evt.audioClip,1f);
-    }
-
-    [ContextMenu("Test Play")]
-    public void Playing()
-    {
-        ShowCanvasQuiz();
-        music.PlayOneShot(musicClip, 1f);
-        
+        yield return new WaitForSeconds(5f);
+        isCooldown = false;
     }
 
     private void OnCollisionEnter(Collision collision)

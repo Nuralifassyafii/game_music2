@@ -1,14 +1,12 @@
+using System;
 using UnityEngine;
 
 public struct StructMusic
 {
-    public AudioSource audioSource { get; private set; }
-    public AudioClip audioClip { get; private set; }
+    public Boolean isPlaying { get; private set; }
 
-    public StructMusic(AudioSource audioSource, AudioClip audioClip)
+    public StructMusic(Boolean isPlayed)
     {
-        this.audioSource = audioSource;
-        this.audioClip = audioClip;
-        
+        this.isPlaying = isPlayed;
     }
 }

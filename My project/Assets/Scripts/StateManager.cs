@@ -6,12 +6,10 @@ public class StateManager : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        GameContext.SceneEvents.Subscribe<StructStatePlayed>(ChangeState);
     }
 
     private void OnDisable()
     {
-        GameContext.SceneEvents?.Unsubscribe<StructStatePlayed>(ChangeState);
     }
 
     public void ChangeState(StructStatePlayed evt)
