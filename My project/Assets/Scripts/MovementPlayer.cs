@@ -6,16 +6,25 @@ public class MovementPlayer : MonoBehaviour
 {
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     private Rigidbody rb;
-    [SerializeField] private float speed = 5f;
+    [SerializeField] private float speed = 1750f;
+    [SerializeField] private int playerNumber;
+    private int playerScore = 0;
     private Vector2 rotation;
     private Boolean isHitMusicBox = false;
     private MusicBoxScripts interactMusicBox = null;
     private StateManager stateManager;
+    private WorldSystemManager worldSystemManager;
 
     void Start()
     {
         stateManager = FindFirstObjectByType<StateManager>();
+        worldSystemManager = FindFirstObjectByType<WorldSystemManager>();
         rb = this.GetComponent<Rigidbody>();
+    }
+
+    public void AddScore(int score)
+    {
+        playerScore += score;
     }
 
     public void OnMovement(InputAction.CallbackContext context)
@@ -25,18 +34,17 @@ public class MovementPlayer : MonoBehaviour
 
     public void MovementPlayerInput(int playerNumber)
     {
-        float newForce = 350f * 5f;
         Vector3 rotationVector = new Vector3(rotation.x, 0, rotation.y);
 
-        rb.AddForce(rotationVector * newForce * Time.deltaTime);
-        Console.WriteLine("Control 2 = "+Input.GetAxis("Vertical"));
+        rb.AddForce(rotationVector * speed * Time.deltaTime);
     }
 
     public void OnInteract(InputAction.CallbackContext context)
     {
         if(context.started && isHitMusicBox && interactMusicBox != null)
         {
-            interactMusicBox.Playing();
+            interactMusicBox.Playing(this);
+            worldSystemManager.SetIsMoving(false);
         }
     }
 
@@ -76,9 +84,13 @@ public class MovementPlayer : MonoBehaviour
     void Update()
     {
         MovementPlayerInput(1);
-        if(stateManager!=null && stateManager.GetCurrentState() == EnumState.moving)
+        if(!worldSystemManager.GetIsMoving())
         {
-            Debug.Log("Player is moving");
+            speed = 0f;
+        }
+        else
+        {
+            speed = 1750f;
         }
     }
 }

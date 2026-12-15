@@ -18,10 +18,17 @@ public class UIQuizManager : MonoBehaviour
     [SerializeField] private TMP_Text resultText;
     [SerializeField] private AudioSource pickedAudioSource;
 
+    private WorldSystemManager worldSystemManager;
+    private MovementPlayer player;
     private AudioClip pickedMusic;
     private Boolean isLocked = false;
     private float countDownTime = 10f;
     private GameObject musicBoxObject;
+
+    void Start()
+    {
+        worldSystemManager = FindFirstObjectByType<WorldSystemManager>();
+    }
 
     public void ActivateCanvas()
     {
@@ -46,6 +53,11 @@ public class UIQuizManager : MonoBehaviour
     public void SetIsLocked(Boolean locked)
     {
         isLocked = locked;
+    }
+
+    public void SetPlayer(MovementPlayer player)
+    {
+        this.player = player;
     }
 
     public void PlayMusic()
@@ -93,6 +105,9 @@ public class UIQuizManager : MonoBehaviour
             ChangeResultText("Selamat tim XXX benar \n +10 point");
             ShowResultObject();
             StartCoroutine(ShowResult());
+            player.AddScore(10);
+            worldSystemManager.SetIsMoving(true);
+            player = null;
             Destroy(musicBoxObject);
         }
         else
@@ -102,6 +117,8 @@ public class UIQuizManager : MonoBehaviour
             ShowResultObject();
             StartCoroutine(ShowResult());
             WrongChoices();
+            worldSystemManager.SetIsMoving(true);
+            player = null;
         }
         SetIsLocked(false);
         Cursor.visible = false;

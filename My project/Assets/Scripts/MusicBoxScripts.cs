@@ -50,11 +50,12 @@ public class MusicBoxScripts : MonoBehaviour
         uiQuizManager.FilledCorrectAnswer(correctAnswer);
     }
 
-    public void Playing()
+    public void Playing(MovementPlayer player)
     {
         if (!isCooldown && !uiQuizManager.GetIsLocked())
         {
             uiQuizManager.SetIsLocked(true);
+            uiQuizManager.SetPlayer(player);
             Cursor.visible = true;
             ShowCanvasQuiz();
             uiQuizManager.SetPickedMusic(musicClip);
