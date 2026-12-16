@@ -1013,6 +1013,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: idMusicBox
+      value: 19
+      objectReference: {fileID: 0}
     - target: {fileID: 5276881154944652548, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
       propertyPath: m_Name
       value: MusicBox (19)
@@ -1186,6 +1190,10 @@ PrefabInstance:
     - target: {fileID: 334921219757394705, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: idMusicBox
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 5276881154944652548, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
       propertyPath: m_Name
@@ -1639,6 +1647,10 @@ PrefabInstance:
     - target: {fileID: 334921219757394705, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: idMusicBox
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 5276881154944652548, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
       propertyPath: m_Name
@@ -2138,6 +2150,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: idMusicBox
+      value: 11
+      objectReference: {fileID: 0}
     - target: {fileID: 5276881154944652548, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
       propertyPath: m_Name
       value: MusicBox (11)
@@ -2200,6 +2216,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: idMusicBox
+      value: 10
+      objectReference: {fileID: 0}
     - target: {fileID: 5276881154944652548, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
       propertyPath: m_Name
       value: MusicBox (10)
@@ -2214,6 +2234,41 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 334921219757394705, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
   m_PrefabInstance: {fileID: 489120809}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &511704177
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 511704178}
+  m_Layer: 0
+  m_Name: Limits
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &511704178
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 511704177}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -12.29, y: 0, z: 0.49}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1287150510}
+  - {fileID: 1282935033}
+  - {fileID: 593238184}
+  - {fileID: 2021184663}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &564833851
 GameObject:
   m_ObjectHideFlags: 0
@@ -2655,12 +2710,12 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 593238180}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.09, y: 0, z: 6.97}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 12.38, y: 0, z: 6.4799995}
   m_LocalScale: {x: 25.277102, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 511704178}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &598807498
 GameObject:
@@ -3045,6 +3100,10 @@ PrefabInstance:
     - target: {fileID: 334921219757394705, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: idMusicBox
+      value: 15
       objectReference: {fileID: 0}
     - target: {fileID: 5276881154944652548, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
       propertyPath: m_Name
@@ -3717,6 +3776,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: idMusicBox
+      value: 7
+      objectReference: {fileID: 0}
     - target: {fileID: 5276881154944652548, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
       propertyPath: m_Name
       value: MusicBox (7)
@@ -4002,6 +4065,10 @@ PrefabInstance:
     - target: {fileID: 334921219757394705, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: idMusicBox
+      value: 14
       objectReference: {fileID: 0}
     - target: {fileID: 5276881154944652548, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
       propertyPath: m_Name
@@ -4405,6 +4472,10 @@ PrefabInstance:
     - target: {fileID: 334921219757394705, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: idMusicBox
+      value: 9
       objectReference: {fileID: 0}
     - target: {fileID: 5276881154944652548, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
       propertyPath: m_Name
@@ -4916,6 +4987,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: idMusicBox
+      value: 21
+      objectReference: {fileID: 0}
     - target: {fileID: 5276881154944652548, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
       propertyPath: m_Name
       value: MusicBox (21)
@@ -5313,6 +5388,10 @@ PrefabInstance:
     - target: {fileID: 334921219757394705, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: idMusicBox
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 5276881154944652548, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
       propertyPath: m_Name
@@ -5769,12 +5848,12 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1282935029}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0.7071068, z: 0, w: 0.7071068}
-  m_LocalPosition: {x: 12.01, y: 0, z: 0.49}
+  m_LocalRotation: {x: -0, y: 0.7071068, z: -0, w: 0.7071068}
+  m_LocalPosition: {x: 24.3, y: 0, z: 0}
   m_LocalScale: {x: 14.504102, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 511704178}
   m_LocalEulerAnglesHint: {x: 0, y: 90, z: 0}
 --- !u!1 &1287150506
 GameObject:
@@ -5881,12 +5960,12 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1287150506}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.09, y: 0, z: -6.33}
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 12.38, y: 0, z: -6.8199997}
   m_LocalScale: {x: 25.277102, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 511704178}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1298340061
 GameObject:
@@ -6496,6 +6575,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: idMusicBox
+      value: 13
+      objectReference: {fileID: 0}
     - target: {fileID: 5276881154944652548, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
       propertyPath: m_Name
       value: MusicBox (13)
@@ -6669,6 +6752,10 @@ PrefabInstance:
     - target: {fileID: 334921219757394705, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: idMusicBox
+      value: 5
       objectReference: {fileID: 0}
     - target: {fileID: 5276881154944652548, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
       propertyPath: m_Name
@@ -6888,6 +6975,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: idMusicBox
+      value: 20
+      objectReference: {fileID: 0}
     - target: {fileID: 5276881154944652548, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
       propertyPath: m_Name
       value: MusicBox (20)
@@ -6941,7 +7032,6 @@ Transform:
   - {fileID: 844411326}
   - {fileID: 343185719}
   - {fileID: 1011134941}
-  - {fileID: 1144504812}
   - {fileID: 489120810}
   - {fileID: 484872134}
   - {fileID: 1469445075}
@@ -6953,6 +7043,7 @@ Transform:
   - {fileID: 2124280051}
   - {fileID: 168409572}
   - {fileID: 1369039633}
+  - {fileID: 1144504812}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1401667314
@@ -7258,6 +7349,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: idMusicBox
+      value: 12
+      objectReference: {fileID: 0}
     - target: {fileID: 5276881154944652548, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
       propertyPath: m_Name
       value: MusicBox (12)
@@ -7545,6 +7640,30 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: musicClip
+      value: 
+      objectReference: {fileID: 8300000, guid: 27d750b9081e47341a8b3ce78d36abc8, type: 3}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: idMusicBox
+      value: 16
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: 'choices.Array.data[0]'
+      value: A. shape of my heart
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: 'choices.Array.data[1]'
+      value: B. looking back
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: 'choices.Array.data[2]'
+      value: C. bye bye
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: 'choices.Array.data[3]'
+      value: D. i want it that way
+      objectReference: {fileID: 0}
     - target: {fileID: 5276881154944652548, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
       propertyPath: m_Name
       value: MusicBox (16)
@@ -7606,6 +7725,10 @@ PrefabInstance:
     - target: {fileID: 334921219757394705, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: idMusicBox
+      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 5276881154944652548, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
       propertyPath: m_Name
@@ -8320,6 +8443,34 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: musicClip
+      value: 
+      objectReference: {fileID: 8300000, guid: 990e921e827f9d844a9867c7fe25e045, type: 3}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: idMusicBox
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: correctAnswer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: 'choices.Array.data[0]'
+      value: A. Turn your love around
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: 'choices.Array.data[1]'
+      value: B. you are the love of my life
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: 'choices.Array.data[2]'
+      value: C. give me the night
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: 'choices.Array.data[3]'
+      value: D. nothing gonna change my love
+      objectReference: {fileID: 0}
     - target: {fileID: 5276881154944652548, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
       propertyPath: m_Name
       value: MusicBox (1)
@@ -8606,6 +8757,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: idMusicBox
+      value: 3
+      objectReference: {fileID: 0}
     - target: {fileID: 5276881154944652548, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
       propertyPath: m_Name
       value: MusicBox (3)
@@ -8837,12 +8992,12 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2021184659}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0.7071068, z: 0, w: 0.7071068}
-  m_LocalPosition: {x: -12.29, y: 0, z: 0.49}
+  m_LocalRotation: {x: -0, y: 0.7071068, z: -0, w: 0.7071068}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 14.504102, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 511704178}
   m_LocalEulerAnglesHint: {x: 0, y: 90, z: 0}
 --- !u!1 &2067933078
 GameObject:
@@ -9116,6 +9271,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: idMusicBox
+      value: 17
+      objectReference: {fileID: 0}
     - target: {fileID: 5276881154944652548, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
       propertyPath: m_Name
       value: MusicBox (17)
@@ -9177,6 +9336,30 @@ PrefabInstance:
     - target: {fileID: 334921219757394705, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: musicClip
+      value: 
+      objectReference: {fileID: 8300000, guid: 8b18b7f99c2458b4aa08abf33e55029e, type: 3}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: idMusicBox
+      value: 18
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: 'choices.Array.data[0]'
+      value: A. Astaga bercanda
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: 'choices.Array.data[1]'
+      value: B. My mine gueh
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: 'choices.Array.data[2]'
+      value: C. kasih aba-aba
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: 'choices.Array.data[3]'
+      value: D. Garam dan madu
       objectReference: {fileID: 0}
     - target: {fileID: 5276881154944652548, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
       propertyPath: m_Name
@@ -9561,6 +9744,10 @@ PrefabInstance:
       propertyPath: m_AnchorMin.x
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 223776026459161400, guid: 8e24a83857a219b4b94eac4393709305, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 2172946231578241289, guid: 8e24a83857a219b4b94eac4393709305, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
@@ -9631,6 +9818,14 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4475221487441925833, guid: 8e24a83857a219b4b94eac4393709305, type: 3}
       propertyPath: m_AnchoredPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4633099938333823262, guid: 8e24a83857a219b4b94eac4393709305, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4633099938333823262, guid: 8e24a83857a219b4b94eac4393709305, type: 3}
+      propertyPath: m_LocalPosition.y
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4634453648515382430, guid: 8e24a83857a219b4b94eac4393709305, type: 3}
@@ -9773,7 +9968,4 @@ SceneRoots:
   - {fileID: 60814286}
   - {fileID: 1796999372}
   - {fileID: 441501021}
-  - {fileID: 1287150510}
-  - {fileID: 1282935033}
-  - {fileID: 593238184}
-  - {fileID: 2021184663}
+  - {fileID: 511704178}

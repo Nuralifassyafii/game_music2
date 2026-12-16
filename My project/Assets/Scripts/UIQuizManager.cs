@@ -16,13 +16,17 @@ public class UIQuizManager : MonoBehaviour
     [Header("Manual Overide Variable")]
     [SerializeField] private GameObject result;
     [SerializeField] private TMP_Text resultText;
+    [SerializeField] private TMP_Text ChoosenTeamText;
     [SerializeField] private AudioSource pickedAudioSource;
 
     private WorldSystemManager worldSystemManager;
+    private String PickedTeam;
+    private int idSelectedMusicBox;
     private MovementPlayer player;
     private AudioClip pickedMusic;
+    private String ChoosenPlayer;
     private Boolean isLocked = false;
-    private float countDownTime = 10f;
+    private float countDownTime = 30f;
     private GameObject musicBoxObject;
 
     void Start()
@@ -45,9 +49,41 @@ public class UIQuizManager : MonoBehaviour
         pickedMusic = audioClip;
     }
 
+    public void SetPickedTeam(int id)
+    {
+        if (id == 1)
+        {
+            PickedTeam = "Merah";
+        }
+        else
+        {
+            PickedTeam = "Biru";
+        }
+    }
+
+    public void SetIdSelectedMusicBox(int id)
+    {
+        idSelectedMusicBox = id;
+    }
+
+    public int GetIdSelectedMusicBox()
+    {
+        return idSelectedMusicBox;
+    }
+
     public Boolean GetIsLocked()
     {
         return isLocked;
+    }
+
+    public void SetChoosenPlayer(String player)
+    {
+        ChoosenPlayer = player;
+    }
+
+    public String GetChoosenPlayer()
+    {
+        return ChoosenPlayer;
     }
 
     public void SetIsLocked(Boolean locked)
@@ -75,6 +111,11 @@ public class UIQuizManager : MonoBehaviour
         musicBoxObject = boxObject;
     }
 
+    public void SetChoosenPlayerText(int id)
+    {
+        SetPickedTeam(id);
+        ChoosenTeamText.text = "Silahkan jawab tim " + PickedTeam;
+    }
 
     public void ChangeChoices(List<String> texes)
     {
@@ -102,34 +143,46 @@ public class UIQuizManager : MonoBehaviour
         if (texts[number].isTrue)
         {
             //right system here
-            ChangeResultText("Selamat tim XXX benar \n +10 point");
-            ShowResultObject();
-            StartCoroutine(ShowResult());
-            player.AddScore(10);
-            worldSystemManager.SetIsMoving(true);
-            player = null;
-            Destroy(musicBoxObject);
+            RightAnswer();
         }
         else
         {
             //box cooldown system here
-            ChangeResultText("Sayang sekali tim xxx belum benar \n cooldown 5 detik");
-            ShowResultObject();
-            StartCoroutine(ShowResult());
-            WrongChoices();
-            worldSystemManager.SetIsMoving(true);
-            player = null;
+            WrongAnswer();
+        }
+    }
+
+    public void WrongAnswer()
+    {
+        ChangeResultText("Sayang sekali tim " + PickedTeam + " belum benar \n cooldown 5 detik");
+        ShowResultObject();
+        StartCoroutine(ShowResult(false));
+        worldSystemManager.SetIsMoving(true);
+        WrongChoices(idSelectedMusicBox);
+        player = null;
+    }
+
+    public void RightAnswer()
+    {
+        ChangeResultText("Selamat tim " + PickedTeam + " benar \n +10 point");
+        ShowResultObject();
+        StartCoroutine(ShowResult(true));
+        player.AddScore(10);
+        worldSystemManager.SetIsMoving(true);
+        player = null;
+        Destroy(musicBoxObject);
+    }
+
+    public void WrongChoices(int idMusicBox)
+    {
+        MusicBoxScripts musicBox = musicBoxObject.GetComponent<MusicBoxScripts>();
+        if (idSelectedMusicBox == idMusicBox)
+        {
+            musicBox.SetIsCooldown(true);
+            musicBox.StartCoroutine(musicBox.Cooldown());
         }
         SetIsLocked(false);
         Cursor.visible = false;
-    }
-
-    public void WrongChoices()
-    {
-        MusicBoxScripts musicBox = musicBoxObject.GetComponent<MusicBoxScripts>();
-        musicBox.SetIsCooldown(true);
-
-        musicBox.StartCoroutine(musicBox.Cooldown());
     }
 
     public void ShowResultObject()
@@ -138,11 +191,26 @@ public class UIQuizManager : MonoBehaviour
         result.SetActive(true);
     }
 
-    private IEnumerator ShowResult()
+    public void StopMusicAndHideResult()
     {
-        yield return new WaitForSeconds(1f);
         StopMusic();
         result.SetActive(false);
+        SetIsLocked(false);
+        Cursor.visible = false;
+    }
+
+    private IEnumerator ShowResult(Boolean isCorrect)
+    {
+        if (isCorrect)
+        {
+            yield return new WaitForSeconds(60f);
+            StopMusicAndHideResult();
+        }
+        else
+        {
+            yield return new WaitForSeconds(1f);
+            StopMusicAndHideResult();
+        }
     }
 
     public void ChangeResultText(String text)
@@ -185,7 +253,7 @@ public class UIQuizManager : MonoBehaviour
             SetSliderValue(currentWaktu);
             ChangeFillImageColor(currentWaktu);
         }
-
+        WrongAnswer();
     }
 
     public void StartCountdown()

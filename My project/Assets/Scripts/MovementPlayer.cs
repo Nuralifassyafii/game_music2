@@ -43,8 +43,7 @@ public class MovementPlayer : MonoBehaviour
     {
         if(context.started && isHitMusicBox && interactMusicBox != null)
         {
-            interactMusicBox.Playing(this);
-            worldSystemManager.SetIsMoving(false);
+            interactMusicBox.Playing(this, playerNumber, interactMusicBox.GetIdMusicBox());
         }
     }
 

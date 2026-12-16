@@ -11,13 +11,16 @@ public class MusicBoxScripts : MonoBehaviour
     [SerializeField] private AudioClip musicClip;
     [SerializeField] private List<String> choices;
     [SerializeField] private int correctAnswer; // 1-4
+    [SerializeField] private int idMusicBox;
 
     private Boolean isCooldown = false;
+    private WorldSystemManager worldSystemManager;
     private UIQuizManager uiQuizManager;
     private Material material;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
+        worldSystemManager = FindFirstObjectByType<WorldSystemManager>();
         Cursor.visible = false;
         material = GetComponent<Renderer>().material;
     }
@@ -40,6 +43,11 @@ public class MusicBoxScripts : MonoBehaviour
         isCooldown = Cooldown;
     }
 
+    public int GetIdMusicBox()
+    {
+        return idMusicBox;
+    }   
+
     public void ShowCanvasQuiz()
     {
         if (uiQuizManager != null)
@@ -48,14 +56,17 @@ public class MusicBoxScripts : MonoBehaviour
         }
         uiQuizManager.ChangeChoices(choices);
         uiQuizManager.FilledCorrectAnswer(correctAnswer);
+        uiQuizManager.SetIdSelectedMusicBox(idMusicBox);
     }
 
-    public void Playing(MovementPlayer player)
+    public void Playing(MovementPlayer player, int playerId, int idMusicBox)
     {
         if (!isCooldown && !uiQuizManager.GetIsLocked())
         {
             uiQuizManager.SetIsLocked(true);
+            worldSystemManager.SetIsMoving(false);
             uiQuizManager.SetPlayer(player);
+            uiQuizManager.SetChoosenPlayerText(playerId);
             Cursor.visible = true;
             ShowCanvasQuiz();
             uiQuizManager.SetPickedMusic(musicClip);
