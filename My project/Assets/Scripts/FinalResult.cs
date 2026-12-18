@@ -1,3 +1,4 @@
+using System;
 using System.Collections;
 using TMPro;
 using Unity.VisualScripting;
@@ -64,23 +65,27 @@ public class FinalResult : MonoBehaviour
         ShowScore(isTimMerah);
     }
 
-    [ContextMenu("show slider")]
-    public void trest()
+    public void ShowScore(int scoreTimMerah, int scoreTimBiru)
     {
-        StartCoroutine(DelayShowScore());
+        StartCoroutine(DelayShowScore(scoreTimMerah,scoreTimBiru));
     }
 
-    private IEnumerator DelayShowScore()
+    private IEnumerator DelayShowScore(int scoreTimMerah,int scoreTimBiru)
     {
-        StartCoroutine(fillSlider(120, true));
+        StartCoroutine(fillSlider(scoreTimMerah, true));
 
         yield return new WaitForSeconds(10f);
 
-        StartCoroutine(fillSlider(100, false));
+        StartCoroutine(fillSlider(scoreTimBiru, false));
 
         yield return new WaitForSeconds(7f);
 
-        StartShowCongrats(true);
+        StartShowCongrats(CheckWhoWin(scoreTimMerah,scoreTimBiru));
+    }
+
+    public Boolean CheckWhoWin(int scoreTimMerah,int scoreTimBiru)
+    {
+        return scoreTimMerah > scoreTimBiru;
     }
 
     public void ShowScore(bool isMerahMenang)

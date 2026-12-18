@@ -30,9 +30,16 @@ public class UIQuizManager : MonoBehaviour
     private float countDownTime = 20f;
     private GameObject musicBoxObject;
     private int countBoxes = 22;
+    private FinalResult finalResult;
+
+    private void Awake()
+    {
+        conclusionCanvas.SetActive(false);
+    }
 
     void Start()
     {
+        finalResult = FindFirstObjectByType<FinalResult>();
         worldSystemManager = FindFirstObjectByType<WorldSystemManager>();
     }
 
@@ -190,16 +197,24 @@ public class UIQuizManager : MonoBehaviour
         }
         else
         {
-            ////set ui akhir here (msh belum)
-            //MovementPlayer[] players = FindObjectsByType<MovementPlayer>(FindObjectsSortMode.None);
-            //List<int> playerScore = new List<int>(players.Length);
-            
-            //foreach(MovementPlayer player in players)
-            //{
-            //    playerScore[player.GetPlayerNumber() - 1] = player.GetPlayerNumber();
-            //}
+            StopMusic();
+            MovementPlayer[] players = FindObjectsByType<MovementPlayer>(FindObjectsSortMode.None);
+            int scoreMerah = 0;
+            int scoreBiru = 0;
+            for(int i =0;i<players.Length; i++)
+            {
+                if (players[i].GetPlayerNumber() == 1)
+                {
+                    scoreMerah = players[i].GetPlayerScore();
+                }
 
+                if (players[i].GetPlayerNumber() == 2)
+                {
+                    scoreBiru = players[i].GetPlayerScore();
+                }
+            }
             conclusionCanvas.SetActive(true);
+            finalResult.ShowScore(scoreMerah, scoreBiru);
         }
     }
 

@@ -3,9 +3,14 @@ using UnityEngine;
 
 public class CanvasGuessCode : MonoBehaviour
 {
+
+    [SerializeField] private GameObject conclusionCanvas;
     private string boxAnswer = "";
     private GameObject boxGO;
     private int interactPlayerNumber;
+    private int boxCount = 10;
+    private FinalResult result;
+    
 
     public void ActivateGameObject(GameObject boxObject, string answer, int playerNumber)
     {
@@ -45,6 +50,7 @@ public class CanvasGuessCode : MonoBehaviour
         {
             Destroy(boxGO);
             AddScoreToPlayer();
+            CheckBoxes();
             Cursor.visible = false;
         }
         else
@@ -53,6 +59,34 @@ public class CanvasGuessCode : MonoBehaviour
         }
     }
 
+    public void CheckBoxes()
+    {
+        if(boxCount > 1)
+        {
+            boxCount--;
+        }
+        else
+        {
+            //show conclusion panel here
+            conclusionCanvas.SetActive(true);
+            BoxMovementPlayer[] boxPlayers = FindObjectsByType<BoxMovementPlayer>(FindObjectsSortMode.None);
+            int scoreMerah = 0;
+            int scoreBiru = 0;
+            for(int i = 0; i < boxPlayers.Length; i++)
+            {
+                if (boxPlayers[i].GetPlayerNumber() == 0)
+                {
+                    scoreMerah = boxPlayers[i].GetPlayerScore();
+                }
+
+                if (boxPlayers[i].GetPlayerNumber() == 1)
+                {
+                    scoreBiru = boxPlayers[i].GetPlayerScore();
+                }
+            }
+            result.ShowScore(scoreMerah,scoreBiru);
+        }
+    }
     public void AddScoreToPlayer()
     {
         BoxMovementPlayer[] interactPlayer = FindObjectsByType<BoxMovementPlayer>(FindObjectsSortMode.None);
@@ -70,6 +104,12 @@ public class CanvasGuessCode : MonoBehaviour
     void Start()
     {
         gameObject.SetActive(false);
+        result = FindFirstObjectByType<FinalResult>();
+    }
+
+    private void Awake()
+    {
+        conclusionCanvas.SetActive(false);
     }
 
     // Update is called once per frame
