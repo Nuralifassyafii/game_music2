@@ -184,22 +184,22 @@ public class UIQuizManager : MonoBehaviour
         Destroy(musicBoxObject);
 
         //checking boxes
-        if(countBoxes != 0)
+        if(countBoxes > 1)
         {
             countBoxes--;
         }
         else
         {
-            //set ui akhir here (msh belum)
-            MovementPlayer[] players = FindObjectsByType<MovementPlayer>(FindObjectsSortMode.None);
-            List<int> playerScore = new List<int>(players.Length);
+            ////set ui akhir here (msh belum)
+            //MovementPlayer[] players = FindObjectsByType<MovementPlayer>(FindObjectsSortMode.None);
+            //List<int> playerScore = new List<int>(players.Length);
             
-            foreach(MovementPlayer player in players)
-            {
-                playerScore[player.GetPlayerNumber() - 1] = player.GetPlayerNumber();
-            }
+            //foreach(MovementPlayer player in players)
+            //{
+            //    playerScore[player.GetPlayerNumber() - 1] = player.GetPlayerNumber();
+            //}
 
-            
+            conclusionCanvas.SetActive(true);
         }
     }
 
