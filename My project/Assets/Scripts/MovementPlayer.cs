@@ -8,6 +8,7 @@ public class MovementPlayer : MonoBehaviour
     private Rigidbody rb;
     [SerializeField] private float speed = 1750f;
     [SerializeField] private int playerNumber;
+    [SerializeField] private Transform resetPosition;
     private int playerScore = 0;
     private Vector2 rotation;
     private Boolean isHitMusicBox = false;
@@ -20,6 +21,16 @@ public class MovementPlayer : MonoBehaviour
         stateManager = FindFirstObjectByType<StateManager>();
         worldSystemManager = FindFirstObjectByType<WorldSystemManager>();
         rb = this.GetComponent<Rigidbody>();
+    }
+
+    public int GetPlayerNumber()
+    {
+        return playerNumber;
+    }
+
+    public int GetPlayerScore()
+    {
+        return playerScore;
     }
 
     public void AddScore(int score)
@@ -45,6 +56,11 @@ public class MovementPlayer : MonoBehaviour
         {
             interactMusicBox.Playing(this, playerNumber, interactMusicBox.GetIdMusicBox());
         }
+    }
+
+    public void ResetPosition()
+    {
+        this.transform.position = resetPosition.position;
     }
 
     public void OnCollisionEnter(Collision collision)

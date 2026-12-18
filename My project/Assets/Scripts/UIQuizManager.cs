@@ -12,6 +12,7 @@ public class UIQuizManager : MonoBehaviour
     [SerializeField] private Image fillImage;
     [SerializeField] private Slider slider;
     [SerializeField] private List<ClassChoicesUI> texts;
+    [SerializeField] private GameObject conclusionCanvas;
 
     [Header("Manual Overide Variable")]
     [SerializeField] private GameObject result;
@@ -26,8 +27,9 @@ public class UIQuizManager : MonoBehaviour
     private AudioClip pickedMusic;
     private String ChoosenPlayer;
     private Boolean isLocked = false;
-    private float countDownTime = 30f;
+    private float countDownTime = 20f;
     private GameObject musicBoxObject;
+    private int countBoxes = 22;
 
     void Start()
     {
@@ -150,6 +152,15 @@ public class UIQuizManager : MonoBehaviour
             //box cooldown system here
             WrongAnswer();
         }
+        EmptyIsTrue();
+    }
+
+    public void EmptyIsTrue()
+    {
+        foreach(ClassChoicesUI choices in texts)
+        {
+            choices.isTrue = false;
+        }
     }
 
     public void WrongAnswer()
@@ -171,6 +182,25 @@ public class UIQuizManager : MonoBehaviour
         worldSystemManager.SetIsMoving(true);
         player = null;
         Destroy(musicBoxObject);
+
+        //checking boxes
+        if(countBoxes != 0)
+        {
+            countBoxes--;
+        }
+        else
+        {
+            //set ui akhir here (msh belum)
+            MovementPlayer[] players = FindObjectsByType<MovementPlayer>(FindObjectsSortMode.None);
+            List<int> playerScore = new List<int>(players.Length);
+            
+            foreach(MovementPlayer player in players)
+            {
+                playerScore[player.GetPlayerNumber() - 1] = player.GetPlayerNumber();
+            }
+
+            
+        }
     }
 
     public void WrongChoices(int idMusicBox)

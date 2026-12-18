@@ -522,6 +522,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MovementPlayer
   speed: 1000
   playerNumber: 2
+  resetPosition: {fileID: 1172504527}
 --- !u!114 &97273192
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -647,6 +648,22 @@ MonoBehaviour:
       m_Calls: []
     m_ActionId: 9caa3d8a-6b2f-4e8e-8bad-6ede561bd9be
     m_ActionName: UI/TrackedDeviceOrientation
+  - m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 97273191}
+        m_TargetAssemblyTypeName: MovementPlayer, Assembly-CSharp
+        m_MethodName: ResetPosition
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+    m_ActionId: 3120dab9-a2b2-46fc-b20e-ed4d91b6fcd5
+    m_ActionName: 'Player/ResetPosition[/Keyboard/space]'
   m_NeverAutoSwitchControlSchemes: 0
   m_DefaultControlScheme: 
   m_DefaultActionMap: Player
@@ -1014,8 +1031,32 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: musicClip
+      value: 
+      objectReference: {fileID: 8300000, guid: ac151ff48898a10478bf07660d332ff5, type: 3}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
       propertyPath: idMusicBox
       value: 19
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: correctAnswer
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: 'choices.Array.data[0]'
+      value: A. Astaga bercanda
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: 'choices.Array.data[1]'
+      value: B. My mine gueh
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: 'choices.Array.data[2]'
+      value: C. kasih aba-aba
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: 'choices.Array.data[3]'
+      value: D. garam dan madu
       objectReference: {fileID: 0}
     - target: {fileID: 5276881154944652548, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
       propertyPath: m_Name
@@ -1192,8 +1233,32 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: musicClip
+      value: 
+      objectReference: {fileID: 8300000, guid: 19a302a6a2208d3498d286633198d389, type: 3}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
       propertyPath: idMusicBox
       value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: correctAnswer
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: 'choices.Array.data[0]'
+      value: A. Satu yang tak bisa lepas
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: 'choices.Array.data[1]'
+      value: B. Berharap tak berpisah
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: 'choices.Array.data[2]'
+      value: C. izinkan aku
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: 'choices.Array.data[3]'
+      value: D. Keabadian
       objectReference: {fileID: 0}
     - target: {fileID: 5276881154944652548, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
       propertyPath: m_Name
@@ -1649,8 +1714,32 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: musicClip
+      value: 
+      objectReference: {fileID: 8300000, guid: 70e2d0100e7d26640951853e1b01077b, type: 3}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
       propertyPath: idMusicBox
       value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: correctAnswer
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: 'choices.Array.data[0]'
+      value: A. Dunia yang nanti
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: 'choices.Array.data[1]'
+      value: B. Iqro
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: 'choices.Array.data[2]'
+      value: C. Bersenja gurau
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: 'choices.Array.data[3]'
+      value: D. Lesung pipi
       objectReference: {fileID: 0}
     - target: {fileID: 5276881154944652548, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
       propertyPath: m_Name
@@ -2151,8 +2240,32 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: musicClip
+      value: 
+      objectReference: {fileID: 8300000, guid: 0827f5d2d47452143b232d61875fc20b, type: 3}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
       propertyPath: idMusicBox
       value: 11
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: correctAnswer
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: 'choices.Array.data[0]'
+      value: A. Aku harus pergi
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: 'choices.Array.data[1]'
+      value: B. Sesi Potret
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: 'choices.Array.data[2]'
+      value: 'C. Fatamorgana '
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: 'choices.Array.data[3]'
+      value: D. Rumah baru
       objectReference: {fileID: 0}
     - target: {fileID: 5276881154944652548, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
       propertyPath: m_Name
@@ -2217,8 +2330,32 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: musicClip
+      value: 
+      objectReference: {fileID: 8300000, guid: e51d89b5d119d3b4bbd0c6fc2e62eb7a, type: 3}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
       propertyPath: idMusicBox
       value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: correctAnswer
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: 'choices.Array.data[0]'
+      value: A. What if i go
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: 'choices.Array.data[1]'
+      value: B. What if i lonely
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: 'choices.Array.data[2]'
+      value: C. What if i call
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: 'choices.Array.data[3]'
+      value: D. What if i wait
       objectReference: {fileID: 0}
     - target: {fileID: 5276881154944652548, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
       propertyPath: m_Name
@@ -3102,8 +3239,32 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: musicClip
+      value: 
+      objectReference: {fileID: 8300000, guid: 7d7f9445df2c71d418ca09a72bfc3c4d, type: 3}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
       propertyPath: idMusicBox
       value: 15
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: correctAnswer
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: 'choices.Array.data[0]'
+      value: A. Sadrah
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: 'choices.Array.data[1]'
+      value: B. Serana
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: 'choices.Array.data[2]'
+      value: C. Jakarta hari ini
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: 'choices.Array.data[3]'
+      value: D. Ada selamanya
       objectReference: {fileID: 0}
     - target: {fileID: 5276881154944652548, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
       propertyPath: m_Name
@@ -3777,8 +3938,32 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: musicClip
+      value: 
+      objectReference: {fileID: 8300000, guid: 724e6e85dea060c40b37c46740bb1fe8, type: 3}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
       propertyPath: idMusicBox
       value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: correctAnswer
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: 'choices.Array.data[0]'
+      value: A. Negoro Angin
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: 'choices.Array.data[1]'
+      value: B. Laut kidul
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: 'choices.Array.data[2]'
+      value: C. Tunggal eka
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: 'choices.Array.data[3]'
+      value: D. Dahlia
       objectReference: {fileID: 0}
     - target: {fileID: 5276881154944652548, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
       propertyPath: m_Name
@@ -4067,8 +4252,28 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: musicClip
+      value: 
+      objectReference: {fileID: 8300000, guid: 61863e5cdc405f2458a2552d8a15cb82, type: 3}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
       propertyPath: idMusicBox
       value: 14
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: 'choices.Array.data[0]'
+      value: A. Sadrah
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: 'choices.Array.data[1]'
+      value: B. Serana
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: 'choices.Array.data[2]'
+      value: C. Jakarta hari ini
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: 'choices.Array.data[3]'
+      value: D. Ada selamanya
       objectReference: {fileID: 0}
     - target: {fileID: 5276881154944652548, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
       propertyPath: m_Name
@@ -4474,8 +4679,28 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: musicClip
+      value: 
+      objectReference: {fileID: 8300000, guid: 2f5f2f43c4fbe6143857656f1219a362, type: 3}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
       propertyPath: idMusicBox
       value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: 'choices.Array.data[0]'
+      value: A. About you
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: 'choices.Array.data[1]'
+      value: B. Somebody else
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: 'choices.Array.data[2]'
+      value: 'C. All i need to hear '
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: 'choices.Array.data[3]'
+      value: D. About us
       objectReference: {fileID: 0}
     - target: {fileID: 5276881154944652548, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
       propertyPath: m_Name
@@ -4988,8 +5213,32 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: musicClip
+      value: 
+      objectReference: {fileID: 8300000, guid: d6edb394ad9958a4093776c9ec6db2e7, type: 3}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
       propertyPath: idMusicBox
       value: 21
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: correctAnswer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: 'choices.Array.data[0]'
+      value: A. Dirimu yang dulu
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: 'choices.Array.data[1]'
+      value: B. Percuma
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: 'choices.Array.data[2]'
+      value: C. Terlalu rapuh
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: 'choices.Array.data[3]'
+      value: D. Kisah tanpa dirimu
       objectReference: {fileID: 0}
     - target: {fileID: 5276881154944652548, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
       propertyPath: m_Name
@@ -5229,6 +5478,37 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1150079812}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!1 &1172504526
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1172504527}
+  m_Layer: 0
+  m_Name: ResetPosition
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1172504527
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1172504526}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0.18, y: 0.76, z: -5.15}
+  m_LocalScale: {x: 0.4, y: 0.4, z: 0.4}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1177321847
 GameObject:
   m_ObjectHideFlags: 0
@@ -5390,8 +5670,28 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: musicClip
+      value: 
+      objectReference: {fileID: 8300000, guid: 36b6682b8af4be549ae9a4c3a1808baa, type: 3}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
       propertyPath: idMusicBox
       value: 6
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: 'choices.Array.data[0]'
+      value: A. A whole new world
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: 'choices.Array.data[1]'
+      value: B. i see the light
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: 'choices.Array.data[2]'
+      value: C. Friends Like me
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: 'choices.Array.data[3]'
+      value: D. Let it go
       objectReference: {fileID: 0}
     - target: {fileID: 5276881154944652548, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
       propertyPath: m_Name
@@ -6576,8 +6876,28 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: musicClip
+      value: 
+      objectReference: {fileID: 8300000, guid: 262026406c5ee674bbbc901987a349bb, type: 3}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
       propertyPath: idMusicBox
       value: 13
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: 'choices.Array.data[0]'
+      value: A. Lihat kebunku
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: 'choices.Array.data[1]'
+      value: B. Ceritanya jatuh cinta
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: 'choices.Array.data[2]'
+      value: C. waktu
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: 'choices.Array.data[3]'
+      value: D. Melati
       objectReference: {fileID: 0}
     - target: {fileID: 5276881154944652548, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
       propertyPath: m_Name
@@ -6754,8 +7074,32 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: musicClip
+      value: 
+      objectReference: {fileID: 8300000, guid: ca60a7501fb3ea7448de2f7625749f0b, type: 3}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
       propertyPath: idMusicBox
       value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: correctAnswer
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: 'choices.Array.data[0]'
+      value: A. Kita ke sana
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: 'choices.Array.data[1]'
+      value: B. Rumah ke rumah
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: 'choices.Array.data[2]'
+      value: 'C. Evaluasi '
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: 'choices.Array.data[3]'
+      value: D. Everything u are
       objectReference: {fileID: 0}
     - target: {fileID: 5276881154944652548, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
       propertyPath: m_Name
@@ -6976,8 +7320,32 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: musicClip
+      value: 
+      objectReference: {fileID: 8300000, guid: 268e05a345a79bf4995ba018523e3b44, type: 3}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
       propertyPath: idMusicBox
       value: 20
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: correctAnswer
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: 'choices.Array.data[0]'
+      value: A. Moral of the story
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: 'choices.Array.data[1]'
+      value: B. Love bomb
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: 'choices.Array.data[2]'
+      value: C. Stop the wedding
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: 'choices.Array.data[3]'
+      value: D. The girl of your dream
       objectReference: {fileID: 0}
     - target: {fileID: 5276881154944652548, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
       propertyPath: m_Name
@@ -7350,8 +7718,32 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: musicClip
+      value: 
+      objectReference: {fileID: 8300000, guid: 8f819febae2e97848b34d4b7e3841177, type: 3}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
       propertyPath: idMusicBox
       value: 12
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: correctAnswer
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: 'choices.Array.data[0]'
+      value: A. Dikala Hujan
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: 'choices.Array.data[1]'
+      value: B. Kita lewati berdua
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: 'choices.Array.data[2]'
+      value: C. Romansa Biru
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: 'choices.Array.data[3]'
+      value: D. Problematik
       objectReference: {fileID: 0}
     - target: {fileID: 5276881154944652548, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
       propertyPath: m_Name
@@ -7727,8 +8119,28 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: musicClip
+      value: 
+      objectReference: {fileID: 8300000, guid: 97f2e44c216dfdb41983851bd6c0c3bf, type: 3}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
       propertyPath: idMusicBox
       value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: 'choices.Array.data[0]'
+      value: A. Negoro Angin
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: 'choices.Array.data[1]'
+      value: B. Laut Kidul
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: 'choices.Array.data[2]'
+      value: 'C. Tunggal Eka '
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: 'choices.Array.data[3]'
+      value: D. Dahlia
       objectReference: {fileID: 0}
     - target: {fileID: 5276881154944652548, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
       propertyPath: m_Name
@@ -7744,6 +8156,108 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 334921219757394705, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
   m_PrefabInstance: {fileID: 1632111165}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1659208964
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1659208968}
+  - component: {fileID: 1659208967}
+  - component: {fileID: 1659208966}
+  - component: {fileID: 1659208965}
+  m_Layer: 5
+  m_Name: Notification
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1659208965
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1659208964}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dc42784cf147c0c48a680349fa168899, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.GraphicRaycaster
+  m_IgnoreReversedGraphics: 1
+  m_BlockingObjects: 0
+  m_BlockingMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+--- !u!114 &1659208966
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1659208964}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0cd44c1031e13a943bb63640046fad76, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.CanvasScaler
+  m_UiScaleMode: 0
+  m_ReferencePixelsPerUnit: 100
+  m_ScaleFactor: 1
+  m_ReferenceResolution: {x: 800, y: 600}
+  m_ScreenMatchMode: 0
+  m_MatchWidthOrHeight: 0
+  m_PhysicalUnit: 3
+  m_FallbackScreenDPI: 96
+  m_DefaultSpriteDPI: 96
+  m_DynamicPixelsPerUnit: 1
+  m_PresetInfoIsWorld: 0
+--- !u!223 &1659208967
+Canvas:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1659208964}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_RenderMode: 0
+  m_Camera: {fileID: 0}
+  m_PlaneDistance: 100
+  m_PixelPerfect: 0
+  m_ReceivesEvents: 1
+  m_OverrideSorting: 0
+  m_OverridePixelPerfect: 0
+  m_SortingBucketNormalizedSize: 0
+  m_VertexColorAlwaysGammaSpace: 0
+  m_AdditionalShaderChannelsFlag: 25
+  m_UpdateRectTransformForStandalone: 0
+  m_SortingLayerID: 0
+  m_SortingOrder: 0
+  m_TargetDisplay: 0
+--- !u!224 &1659208968
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1659208964}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 0, y: 0, z: 0}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1996081527}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0, y: 0}
+  m_AnchorMax: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 0, y: 0}
+  m_Pivot: {x: 0, y: 0}
 --- !u!1 &1737111693
 GameObject:
   m_ObjectHideFlags: 0
@@ -8446,7 +8960,7 @@ PrefabInstance:
     - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
       propertyPath: musicClip
       value: 
-      objectReference: {fileID: 8300000, guid: 990e921e827f9d844a9867c7fe25e045, type: 3}
+      objectReference: {fileID: 8300000, guid: 9f793fa385602d840aa0a244555b970b, type: 3}
     - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
       propertyPath: idMusicBox
       value: 1
@@ -8758,8 +9272,32 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: musicClip
+      value: 
+      objectReference: {fileID: 8300000, guid: ea2d2ccd9efdbe04abd8352dfe8501d9, type: 3}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
       propertyPath: idMusicBox
       value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: correctAnswer
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: 'choices.Array.data[0]'
+      value: A. Mainan Shinchan
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: 'choices.Array.data[1]'
+      value: B. Beruang Shinchan
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: 'choices.Array.data[2]'
+      value: C. Crayon Shinchan
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: 'choices.Array.data[3]'
+      value: D. Shinchan
       objectReference: {fileID: 0}
     - target: {fileID: 5276881154944652548, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
       propertyPath: m_Name
@@ -8887,6 +9425,180 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1987143301}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!1 &1996081526
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1996081527}
+  - component: {fileID: 1996081530}
+  - component: {fileID: 1996081529}
+  - component: {fileID: 1996081528}
+  - component: {fileID: 1996081531}
+  m_Layer: 5
+  m_Name: NotificationCooldown
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &1996081527
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1996081526}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1659208968}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 1}
+  m_AnchorMax: {x: 0.5, y: 1}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 1920, y: 149.2419}
+  m_Pivot: {x: 0.5, y: 1}
+--- !u!95 &1996081528
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1996081526}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: ac85d726afabe7844ab4834d06220c44, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &1996081529
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1996081526}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.TextMeshPro::TMPro.TextMeshProUGUI
+  m_Material: {fileID: 0}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_text: Music box masih cooldown
+  m_isRightToLeft: 0
+  m_fontAsset: {fileID: 11400000, guid: 06fa25b835e5abb45ad26ec5ddf55772, type: 2}
+  m_sharedMaterial: {fileID: 2100000, guid: b4bedd0390b6dc54c8fd817e205e18a5, type: 2}
+  m_fontSharedMaterials: []
+  m_fontMaterial: {fileID: 0}
+  m_fontMaterials: []
+  m_fontColor32:
+    serializedVersion: 2
+    rgba: 4284936447
+  m_fontColor: {r: 1, g: 0.9411765, b: 0.4, a: 1}
+  m_enableVertexGradient: 0
+  m_colorMode: 3
+  m_fontColorGradient:
+    topLeft: {r: 1, g: 1, b: 1, a: 1}
+    topRight: {r: 1, g: 1, b: 1, a: 1}
+    bottomLeft: {r: 1, g: 1, b: 1, a: 1}
+    bottomRight: {r: 1, g: 1, b: 1, a: 1}
+  m_fontColorGradientPreset: {fileID: 0}
+  m_spriteAsset: {fileID: 0}
+  m_tintAllSprites: 0
+  m_StyleSheet: {fileID: 0}
+  m_TextStyleHashCode: -1183493901
+  m_overrideHtmlColors: 0
+  m_faceColor:
+    serializedVersion: 2
+    rgba: 4294967295
+  m_fontSize: 83.1
+  m_fontSizeBase: 83.1
+  m_fontWeight: 400
+  m_enableAutoSizing: 0
+  m_fontSizeMin: 18
+  m_fontSizeMax: 72
+  m_fontStyle: 0
+  m_HorizontalAlignment: 2
+  m_VerticalAlignment: 512
+  m_textAlignment: 65535
+  m_characterSpacing: 0
+  m_characterHorizontalScale: 1
+  m_wordSpacing: 0
+  m_lineSpacing: 0
+  m_lineSpacingMax: 0
+  m_paragraphSpacing: 0
+  m_charWidthMaxAdj: 0
+  m_TextWrappingMode: 1
+  m_wordWrappingRatios: 0.4
+  m_overflowMode: 0
+  m_linkedTextComponent: {fileID: 0}
+  parentLinkedComponent: {fileID: 0}
+  m_enableKerning: 0
+  m_ActiveFontFeatures: 6e72656b
+  m_enableExtraPadding: 0
+  checkPaddingRequired: 0
+  m_isRichText: 1
+  m_EmojiFallbackSupport: 1
+  m_parseCtrlCharacters: 1
+  m_isOrthographic: 1
+  m_isCullingEnabled: 0
+  m_horizontalMapping: 0
+  m_verticalMapping: 0
+  m_uvLineOffset: 0
+  m_geometrySortingOrder: 0
+  m_IsTextObjectScaleStatic: 0
+  m_VertexBufferAutoSizeReduction: 0
+  m_useMaxVisibleDescender: 1
+  m_pageToDisplay: 1
+  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_isUsingLegacyAnimationComponent: 0
+  m_isVolumetricText: 0
+  m_hasFontAssetChanged: 0
+  m_baseMaterial: {fileID: 0}
+  m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!222 &1996081530
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1996081526}
+  m_CullTransparentMesh: 1
+--- !u!114 &1996081531
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1996081526}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f74f0ce4c43618947bbffb377fc3b32f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SetAnimationNotif
+  animation: {fileID: 1996081528}
 --- !u!1 &2021184659
 GameObject:
   m_ObjectHideFlags: 0
@@ -9272,8 +9984,32 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: musicClip
+      value: 
+      objectReference: {fileID: 8300000, guid: f1df0366a7ce6fd499651038238266c0, type: 3}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
       propertyPath: idMusicBox
       value: 17
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: correctAnswer
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: 'choices.Array.data[0]'
+      value: A. November
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: 'choices.Array.data[1]'
+      value: B. December
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: 'choices.Array.data[2]'
+      value: C. January
+      objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: 'choices.Array.data[3]'
+      value: D. February
       objectReference: {fileID: 0}
     - target: {fileID: 5276881154944652548, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
       propertyPath: m_Name
@@ -9340,7 +10076,7 @@ PrefabInstance:
     - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
       propertyPath: musicClip
       value: 
-      objectReference: {fileID: 8300000, guid: 8b18b7f99c2458b4aa08abf33e55029e, type: 3}
+      objectReference: {fileID: 8300000, guid: ba685eb0962c3af4fa22427fc75307ee, type: 3}
     - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
       propertyPath: idMusicBox
       value: 18
@@ -9445,6 +10181,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2810310519926223271, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
+      propertyPath: musicClip
+      value: 
+      objectReference: {fileID: 8300000, guid: d93dd335174ca1144b8fd24affbd144f, type: 3}
     - target: {fileID: 5276881154944652548, guid: 06685e7b56645dc41acccad03acb1d02, type: 3}
       propertyPath: m_Name
       value: MusicBox
@@ -9602,6 +10342,22 @@ MonoBehaviour:
       m_Calls: []
     m_ActionId: 9caa3d8a-6b2f-4e8e-8bad-6ede561bd9be
     m_ActionName: UI/TrackedDeviceOrientation
+  - m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 8296348089004589598}
+        m_TargetAssemblyTypeName: MovementPlayer, Assembly-CSharp
+        m_MethodName: ResetPosition
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+    m_ActionId: 67823ee1-3c49-4009-a7d7-634a63e68e9a
+    m_ActionName: 'Player/ResetPosition[/Keyboard/f]'
   m_NeverAutoSwitchControlSchemes: 0
   m_DefaultControlScheme: 
   m_DefaultActionMap: 
@@ -9720,6 +10476,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::MovementPlayer
   speed: 1000
   playerNumber: 1
+  resetPosition: {fileID: 1172504527}
 --- !u!1001 &8888754228038960387
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -9748,6 +10505,14 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 387989183471102531, guid: 8e24a83857a219b4b94eac4393709305, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 387989183471102531, guid: 8e24a83857a219b4b94eac4393709305, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 2172946231578241289, guid: 8e24a83857a219b4b94eac4393709305, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
@@ -9768,6 +10533,18 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.x
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2721777831110082021, guid: 8e24a83857a219b4b94eac4393709305, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2721777831110082021, guid: 8e24a83857a219b4b94eac4393709305, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2721777831110082021, guid: 8e24a83857a219b4b94eac4393709305, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 2849929679987764865, guid: 8e24a83857a219b4b94eac4393709305, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
@@ -9786,6 +10563,30 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2849929679987764865, guid: 8e24a83857a219b4b94eac4393709305, type: 3}
       propertyPath: m_AnchoredPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3781260287388529013, guid: 8e24a83857a219b4b94eac4393709305, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3781260287388529013, guid: 8e24a83857a219b4b94eac4393709305, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3913529580912460590, guid: 8e24a83857a219b4b94eac4393709305, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3913529580912460590, guid: 8e24a83857a219b4b94eac4393709305, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3913529580912460590, guid: 8e24a83857a219b4b94eac4393709305, type: 3}
+      propertyPath: m_AnchorMin.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3913529580912460590, guid: 8e24a83857a219b4b94eac4393709305, type: 3}
+      propertyPath: m_AnchorMin.y
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4110312950136148762, guid: 8e24a83857a219b4b94eac4393709305, type: 3}
@@ -9818,6 +10619,18 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4475221487441925833, guid: 8e24a83857a219b4b94eac4393709305, type: 3}
       propertyPath: m_AnchoredPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4586433689912338198, guid: 8e24a83857a219b4b94eac4393709305, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4586433689912338198, guid: 8e24a83857a219b4b94eac4393709305, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4586433689912338198, guid: 8e24a83857a219b4b94eac4393709305, type: 3}
+      propertyPath: m_AnchorMin.y
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4633099938333823262, guid: 8e24a83857a219b4b94eac4393709305, type: 3}
@@ -9852,10 +10665,30 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4769216655530089038, guid: 8e24a83857a219b4b94eac4393709305, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4769216655530089038, guid: 8e24a83857a219b4b94eac4393709305, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4769216655530089038, guid: 8e24a83857a219b4b94eac4393709305, type: 3}
+      propertyPath: m_AnchorMin.y
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 5056075029059752284, guid: 8e24a83857a219b4b94eac4393709305, type: 3}
       propertyPath: pickedAudioSource
       value: 
       objectReference: {fileID: 323260209}
+    - target: {fileID: 7972803792619757202, guid: 8e24a83857a219b4b94eac4393709305, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7972803792619757202, guid: 8e24a83857a219b4b94eac4393709305, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8247975737702361496, guid: 8e24a83857a219b4b94eac4393709305, type: 3}
       propertyPath: m_Name
       value: CanvasQuiz
@@ -9969,3 +10802,5 @@ SceneRoots:
   - {fileID: 1796999372}
   - {fileID: 441501021}
   - {fileID: 511704178}
+  - {fileID: 1172504527}
+  - {fileID: 1659208968}

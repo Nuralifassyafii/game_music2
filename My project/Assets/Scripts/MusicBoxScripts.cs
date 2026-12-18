@@ -14,12 +14,14 @@ public class MusicBoxScripts : MonoBehaviour
     [SerializeField] private int idMusicBox;
 
     private Boolean isCooldown = false;
+    private SetAnimationNotif notification;
     private WorldSystemManager worldSystemManager;
     private UIQuizManager uiQuizManager;
     private Material material;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
+        notification = FindFirstObjectByType<SetAnimationNotif>();
         worldSystemManager = FindFirstObjectByType<WorldSystemManager>();
         Cursor.visible = false;
         material = GetComponent<Renderer>().material;
@@ -78,7 +80,13 @@ public class MusicBoxScripts : MonoBehaviour
         {
             //set alert here
             Debug.Log("Still Cooldown");
+            ShowNotification();
         }
+    }
+
+    public void ShowNotification()
+    {
+        notification.TriggerAnimation();
     }
 
     public IEnumerator Cooldown()
