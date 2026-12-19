@@ -74,7 +74,7 @@ public class FinalResult : MonoBehaviour
     {
         StartCoroutine(fillSlider(scoreTimMerah, true));
 
-        yield return new WaitForSeconds(10f);
+        yield return new WaitForSeconds(8f);
 
         StartCoroutine(fillSlider(scoreTimBiru, false));
 
